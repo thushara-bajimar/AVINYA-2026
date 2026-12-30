@@ -12,7 +12,8 @@
     "test:step4": "node server/test-step4.js",
     "test:step6": "node server/test-step6.js",
     "test:step7": "node server/test-step7.js",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "test": "node --test"
   },
   "dependencies": {
     "@google/genai": "^2.19.0",
